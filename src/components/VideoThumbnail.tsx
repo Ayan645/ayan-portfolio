@@ -23,7 +23,6 @@ export function VideoThumbnail({ project }: VideoThumbnailProps) {
           <iframe
             src={`${project.video.replace(/\/$/, '')}/embed`}
             className="w-full h-full border-none"
-            allowtransparency="true"
             allow="encrypted-media"
             scrolling="no"
           ></iframe>
