@@ -5,8 +5,9 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 
 export const metadata: Metadata = {
-  title: "Ayan Sheikh | Video Editor",
-  description: "Ayan Sheikh - Professional Video Editor. Short-form content, brand films, reels & cinematic edits.",
+  title: "Ayan Sheikh | Software Engineer & Creative Editor",
+  description:
+    "Ayan Sheikh — Computer Engineering student (SPPU '27) building local-first AI & video systems alongside commercial editing work.",
 };
 
 export default function RootLayout({

@@ -22,9 +22,10 @@ export function VideoThumbnail({ project }: VideoThumbnailProps) {
         <div className="w-full max-w-[320px] aspect-[9/16] bg-[#050505] overflow-hidden border border-white/5 rounded-md shadow-lg shadow-black/50">
           <iframe
             src={`${project.video.replace(/\/$/, '')}/embed`}
+            title={`${project.client} — ${project.title}`}
+            loading="lazy"
             className="w-full h-full border-none"
             allow="encrypted-media"
-            scrolling="no"
           ></iframe>
         </div>
       ) : (
